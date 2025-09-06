@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+
+<body class="w-[100vw] h-[100vh]">
+    <!-- header -->
+    <header class="bg-black w-full flex gap-2.5  flex-wrap justify-center">
+        <img src="/images/logo.png" class="w-[60px] h-[80px] md:w-[100px] md:h-[120px] left-0">
+        <div class="flex flex-col">
+            <div class=" hidden md:flex md:flex-wrap md:space-x-[500px] border-b border-gray-500">
+                <div class="flex justify-center space-x-3">
+                    <span class="text-gray-600 text-[8px]">
+                        Ярославское шоссе, владение 2 В, строение 3 (МКАД, 95 км)
+                    </span></div>
+                <div class="flex space-x-8">
+                    <span class="text-[8px] text-white">Записаться на сервис</span>
+                    <span class="text-[8px] text-white">Тест-драйв</span>
+                </div>
+            </div>
+            <div class=" md:gap-2.5 mt-2 gap-2 flex md:flex-row flex-wrap md:space-x-[400px]">
+                <div class="flex  md:block">
+                    <span class=" text-[20px] text-white ">АВТОРУСЬ TANK</span>
+                    <span class="text-gray-500 text-[20px] hidden md:inline">|</span>
+                    <span class="text-[15px] text-white hidden md:inline">Официальный дилер</span>
+                </div>
+                <div class="flex flex-wrap flex-col gap-3">
+                    <div class="hidden   md:flex flex-col"><span class="text-[20px] text-white">+7 (999)
+                            999-99-99</span> <span class="text-[5px] text-gray-300">Мы на связи</span></div>
+                    <button id="openmodal"
+                        class="text-white  bg-orange-700 rounded-lg text-center text-[12px] w-[40px] h-[40px] ml-[110px] md:ml-0 md:m-[10px] md:w-[150px] cursor-pointer">
+                        <i class="text-white fas fa-phone"></i><span class="hidden md:inline"> Заказать
+                            звонок</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- banner -->
+    <div class="relative">
+        <img src="/images/t1.png" class="object-center h-[350px] md:h-auto w-full object-cover">
+        <div
+            class="md:absolute bg-black md:bg-inherit py-[10px]  flex flex-col gap-1 md:gap-4 md:top-[120px] md:left-[160px] top-[50px]">
+            <span class=":text-[20px] text-gray-300 font-semibold">Улучшим любые условия</span>
+            <span class="text-[40px] text-white font-extrabold">TANK 500</span>
+            <span class="text-[20px] text-gray-300 font-semibold">Осталось всего 5 автомобилей!</span>
+            <button class="w-[90%] md:w-[220px] md:text-[15px]  bg-orange-700 h-[50px] rounded-lg cursor-pointer">
+                Получить предложение ></button>
+        </div>
+    </div>
+    <!-- main -->
+    <main class="flex flex-col items-center justify-center bg-black w-full ">
+        <div class="bg-gray-900 rounded-lg  mt-2.5 md:w-[85%] w-full flex flex-wrap justify-center items-center">
+            <span class="text-[20px] text-center  font-bold text-white">Срок действия <br>
+                спецпредложения:</span>
+            <div class="flex justify-center items-center  gap-1 md:gap-5 py-2 px-2">
+                <div class="gradiant1 rounded-full  w-[80px] h-[80px] relative flex justify-center items-center">
+                    <div class="absolute w-[70px] h-[70px] bg-black rounded-full flex flex-col">
+                        <span class="text-white text-[30px] text-center">3</span>
+                        <span class="text-gray-300 text-[10px] text-center">dey</span>
+                    </div>
+                </div>
+                <span class="text-white text-[40px]">:</span>
+                <div class="gradiant2 rounded-full w-[80px] h-[80px] relative flex justify-center items-center">
+                    <div class="absolute w-[70px] h-[70px] bg-black rounded-full flex flex-col">
+                        <span class="text-white text-[30px] text-center">06</span>
+                        <span class="text-gray-300 text-[10px] text-center">hour</span>
+                    </div>
+                </div>
+                <span class="text-white text-[40px]">:</span>
+                <div class="gradiant3 rounded-full w-[80px] h-[80px] relative flex justify-center items-center">
+                    <div class="absolute  w-[70px] h-[70px] bg-black rounded-full flex flex-col">
+                        <span class="text-white text-[30px] text-center">14</span>
+                        <span class="text-gray-300 text-[10px] text-center">min</span>
+                    </div>
+                </div>
+                <span class="text-white text-[40px]">:</span>
+                <div class="gradiant4 rounded-full w-[80px] h-[80px] relative flex justify-center items-center">
+                    <div class="absolute w-[70px] h-[70px] bg-black rounded-full flex flex-col">
+                        <span class="text-white text-[30px] text-center">55</span>
+                        <span class="text-gray-300 text-[10px] text-center">sec</span>
+                    </div>
+                </div>
+            </div>
+            <button
+                class="md:w-[220px]  bg-orange-700 w-[90%] h-[40px] md:h-[50px] rounded-lg cursor-pointer text-[15px]">Узнать
+                цену с выгодами ></button>
+        </div>
+        <div class="w-[95%] flex flex-wrap gap-3 mt-2">
+            <div
+                class="md:w-[30%] w-full h-[120px] border border-gray-400 rounded-lg flex justify-center items-center flex-col">
+                <span class="text-white text-[20px] font-bold flex"><img src="/images/award-03.png" alt=""
+                        class="w-[22px] h-[22px] mx-1.5"> Официальный дилер</span>
+                <span class="text-gray-400 text-[10px] font-semibold">Гарантируем высокое качество <br>
+                    обслуживания.</span>
+            </div>
+            <div
+                class="md:w-[30%] w-full h-[120px] border border-gray-400 rounded-lg flex justify-center items-center flex-col">
+                <span class="text-white text-[20px] font-bold flex"><img src="/images/clock-rewind.png" alt=""
+                        class="w-[22px] h-[22px] mx-1.5">ПОКУПКА АВТО ЗА 1 ДЕНЬ</span>
+                <span class="text-gray-400 text-[10px] font-semibold">Удобный процесс покупки, включая <br> оформление
+                    всех документов.</span>
+            </div>
+            <div
+                class="md:w-[30%] w-full h-[120px] border border-gray-400 rounded-lg flex justify-center items-center flex-col">
+                <span class="text-white text-[20px] font-bold flex"><img src="/images/clipboard-check.png" alt=""
+                        class="w-[22px] h-[22px] mx-1.5 my-1.5">
+                    ВСЕ КОМПЛЕКТАЦИИ <br> В НАЛИЧИИ</span>
+                <span class="text-gray-400 text-[10px] font-semibold">Широкий выбор комплектаций <br>,  с полным пакетом
+                    документов</span>
+            </div>
+        </div>
+        <div>
+            <p class="text-white text-[30px] mt-[45px] text-center font-bold">ЗАБРОНИРУЙТЕ Автомобиль СЕГОДНЯ И ПОЛУЧИТЕ
+                <br> ДОПОЛНИТЕЛЬНУЮ ВЫГОДУ 100 000 ₽</p>
+            <div class="flex justify-center items-center space-x-8">
+                <div class="flex flex-col justify-center items-center w-1/5"><img src="/images/t2.png" class="w-full">
+                    <span class="text-white text-[15px]">tank 500</span></div>
+                <div class="flex flex-col  justify-center items-center w-1/6"><img src="/images/t3.png" class="w-full">
+                    <span class="text-white text-[15px]">tank 300</span></div>
+            </div>
+        </div>
+        <div class="flex flex-col justify-center items-center bg-gray-900 w-full gap-4">
+            <div class=" w-[85%]  flex flex-wrap">
+                <div class=" md:w-[66%] w-[390px]">
+                    <img src="/images/1.png" class="w-full">
+                </div>
+                <div class="flex flex-col w-full md:w-[33%]">
+                    <span class="text-orange-700 text-[10px]">Только в АВТОРУСЬ!</span>
+                    <span class="text-white text-[35px] font-bold">TANK 300</span>
+                    <span class="text-white text-[20px]">Выгода по Trade-In <br>
+                        до 450 000 ₽ </span>
+                    <button class="bg-orange-700 rounded-lg text-white text-center text-[10px] w-[55%] h-[30px]"><i
+                            class="text-white fas fa-triangle-exclamation"></i> Ограниченное предложение! <i
+                            class="text-white fas fa-triangle-exclamation"></i></button>
+                    <div class="w-full mt-6 gap-y-2 flex flex-col">
+                        <button class="bg-orange-700 w-11/12 rounded-lg h-[55px]">Узнать стоимость по акции ></button>
+                        <button
+                            class="bg-black border border-orange-700 w-11/12 rounded-lg h-[55px] text-white">Тест-драйв
+                            ></button>
+                        <button
+                            class="bg-black border border-orange-700 w-11/12 rounded-lg h-[55px] text-white">Рассчитать
+                            кредит ></button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="w-[85%] gap-3 flex flex-wrap">
+                <div class="md:w-[24%] w-full bg-black rounded-lg p-2 text-center">
+                    <span class="text-orange-700 "><i class="fas fa-clipboard-check"></i></span>
+                    <span class="text-white text-[12px]">Автомобили в наличии <br>
+                        с ПТС</span></div>
+                <div class="md:w-[24%] w-full bg-black rounded-lg p-2 text-center">
+                    <span class="text-orange-700 "><i class="fas fa-shield"></i></span>
+                    <span class="text-white text-[12px]">Сервисная поддержка <br>
+                        до 5 лет / 150 000 км</span></div>
+                <div class="md:w-[24%] w-full bg-black rounded-lg p-2 text-center">
+                    <span class="text-orange-700 "><i class="fas fa-tag"></i></span>
+                    <span class="text-white text-[12px]">Улучшим любое <br>
+                        предложение</span></div>
+                <div class="md:w-[24%] h- w-full bg-black rounded-lg p-2 text-center">
+                    <span class="text-orange-700 "><i class="fas fa-certificate"></i></span>
+                    <span class="text-white text-[12px]">Кредит 0,01%</span></div>
+            </div>
+            <div class="w-[85%] flex h-[100px] gap-3">
+                <img src="/images/300.1.png" class="w-[19%] rounded-lg">
+                <img src="/images/300.2.png" class="w-[19%] rounded-lg">
+                <img src="/images/300.3.png" class="w-[19%] rounded-lg">
+                <img src="/images/300.4.png" class="w-[19%] rounded-lg">
+                <img src="/images/300.5.png" class="w-[19%] rounded-lg">
+            </div>
+        </div>
+
+
+
+
+        <div class="flex flex-col justify-center items-center bg-gray-800 w-full gap-4 p-4">
+            <div class=" w-[85%]  flex flex-wrap">
+
+                <div class="md:w-[66%] w-full">
+                    <img src="/images/1 (1).png" class="w-full">
+                </div>
+                <div class="flex flex-col md:w-[33%] w-full">
+                    <span class="text-orange-700 text-[10px]">Только в АВТОРУСЬ!</span>
+                    <span class="text-white text-[35px] font-bold">TANK 500</span>
+                    <span class="text-white text-[20px]">Выгода по Trade-In <br>
+                        до 450 000 ₽ </span>
+                    <button class="bg-orange-700 rounded-lg text-white text-center text-[10px] w-[55%] h-[30px]"><i
+                            class="text-white fas fa-triangle-exclamation"></i> Ограниченное предложение! <i
+                            class="text-white fas fa-triangle-exclamation"></i></button>
+                    <div class="w-full mt-6 gap-y-2 flex flex-col">
+                        <button class="bg-orange-700 w-11/12 rounded-lg h-[55px]">Узнать стоимость по акции ></button>
+                        <button
+                            class="bg-black border border-orange-700 w-11/12 rounded-lg h-[55px] text-white">Тест-драйв
+                            ></button>
+                        <button
+                            class="bg-black border border-orange-700 w-11/12 rounded-lg h-[55px] text-white">Рассчитать
+                            кредит ></button>
+                    </div>
+                </div>
+            </div>
+            <div class="w-[85%] gap-3 flex flex-wrap">
+                <div class="md:w-[24%] h-[60px] w-full bg-black rounded-lg p-2 text-center">
+                    <span class="text-orange-700 "><i class="fas fa-clipboard-check"></i></span>
+                    <span class="text-white text-[12px]">Автомобили в наличии <br>
+                        с ПТС</span></div>
+                <div class="md:w-[24%] h-[60px] w-full bg-black rounded-lg p-2 text-center">
+                    <span class="text-orange-700 "><i class="fas fa-shield"></i></span>
+                    <span class="text-white text-[12px]">Сервисная поддержка <br>
+                        до 5 лет / 150 000 км</span></div>
+                <div class="md:w-[24%] h-[60px] w-full bg-black rounded-lg p-2 text-center">
+                    <span class="text-orange-700 "><i class="fas fa-tag"></i></span>
+                    <span class="text-white text-[12px]">Улучшим любое <br>
+                        предложение</span></div>
+                <div class="md:w-[24%] h-[60px] w-full bg-black rounded-lg p-2 text-center">
+                    <span class="text-orange-700 "><i class="fas fa-certificate"></i></span>
+                    <span class="text-white text-[12px]">Кредит 0,01%</span></div>
+            </div>
+            <div class="w-[85%] flex h-[100px] gap-3">
+                <img src="/images/500.1.png" class="w-[19%] rounded-lg">
+                <img src="/images/500.2.png" class="w-[19%] rounded-lg">
+                <img src="/images/500.3.png" class="w-[19%] rounded-lg">
+                <img src="/images/500.4.png" class="w-[19%] rounded-lg">
+                <img src="/images/500.5.png" class="w-[19%] rounded-lg">
+            </div>
+        </div>
+
+
+        <div class="w-full bg-black flex flex-col justify-center items-center">
+            <div class="w-[85%] gap-4 flex flex-col justify-center items-center">
+                <h2 class="text-white text-center font-bold text-[35px]">ПОДБЕРИТЕ КОМПЛЕКТАЦИЮ</h2>
+                <div class="w-[85%] flex flex-wrap gap-4">
+                    <div class="flex flex-col w-full md:w-[30%]">
+                        <span class="text-white  text-[10px]">Модель</span>
+                        <select name="" id="" class="rounded-lg bg-gray-400"></select>
+                    </div>
+                    <div class="flex flex-col w-full md:w-[30%]">
+                        <span class="text-white  text-[10px]">Комплектация</span>
+                        <select name="" id="" class="rounded-lg bg-gray-400"></select>
+                    </div>
+                    <div class="flex flex-col w-full md:w-[30%]">
+                        <span class="text-white   text-[10px]">Двигатель</span>
+                        <select name="" id="" class="rounded-lg bg-gray-400"></select>
+                    </div>
+                </div>
+                <div class="w-[85%] border border-gray-300 rounded-lg flex flex-wrap">
+                    <img src="/images/t2.png" class="w-full md:w-[25%] object-cover">
+                    <div class="w-full md:w-[73%]">
+                        <div class="w-full flex flex-wrap  p-4">
+                            <div class="w-[50%]">
+                                <span class="text-white text-[20px] font-bold">TANK 300</span>
+                                <span class="text-white text-[15px]">2.0 л. Бензин, Полный, Автоматическая</span><br>
+                                <del class="text-white text-[20px] font-semibold mt-7">3,649,000 p</del>
+                            </div>
+                            <div class="w-[50%] flex flex-col gap-3">
+                                <button class="bg-orange-700 rounded-lg w-full h-[35px] text-center">Получить
+                                    предложение ></button>
+                                <button
+                                    class="bg-black border border-orange-700 rounded-lg w-full h-[35px] text-center text-white">Тест-драйв
+                                    ></button>
+                            </div>
+                            <div class="w-full mt-4">
+                                <span class="text-white text-[13px]"> <i class="fas fa-tag text-orange-700"></i>Выгода
+                                    по Trade-in до 450 000 ₽ </span>
+                                <span class="text-white text-[13px]"> <i
+                                        class="fas fa-gift text-orange-700"></i>Керамическое покрытие в подарок! </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-[85%] border border-gray-300 rounded-lg flex flex-wrap">
+                    <img src="/images/t2.png" class="w-full md:w-[25%] object-cover">
+                    <div class="w-full md:w-[73%]">
+                        <div class="w-full flex flex-wrap  p-4">
+                            <div class="w-[50%]">
+                                <span class="text-white text-[20px] font-bold">TANK 300</span>
+                                <span class="text-white text-[15px]">2.0 л. Бензин, Полный, Автоматическая</span><br>
+                                <del class="text-white text-[20px] font-semibold mt-7">3,649,000 p</del>
+                            </div>
+                            <div class="w-[50%] flex flex-col gap-3">
+                                <button class="bg-orange-700 rounded-lg w-full h-[35px] text-center">Получить
+                                    предложение ></button>
+                                <button
+                                    class="bg-black border border-orange-700 rounded-lg w-full h-[35px] text-center text-white">Тест-драйв
+                                    ></button>
+                            </div>
+                            <div class="w-full mt-4">
+                                <span class="text-white text-[13px]"> <i class="fas fa-tag text-orange-700"></i>Выгода
+                                    по Trade-in до 450 000 ₽ </span>
+                                <span class="text-white text-[13px]"> <i
+                                        class="fas fa-gift text-orange-700"></i>Керамическое покрытие в подарок! </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-[85%] border border-gray-300 rounded-lg flex flex-wrap">
+                    <img src="/images/t2.png" class="w-full md:w-[25%] object-cover">
+                    <div class="w-full md:w-[73%]">
+                        <div class="w-full flex flex-wrap  p-4">
+                            <div class="w-[50%]">
+                                <span class="text-white text-[20px] font-bold">TANK 300</span>
+                                <span class="text-white text-[15px]">2.0 л. Бензин, Полный, Автоматическая</span><br>
+                                <del class="text-white text-[20px] font-semibold mt-7">3,649,000 p</del>
+                            </div>
+                            <div class="w-[50%] flex flex-col gap-3">
+                                <button class="bg-orange-700 rounded-lg w-full h-[35px] text-center">Получить
+                                    предложение ></button>
+                                <button
+                                    class="bg-black border border-orange-700 rounded-lg w-full h-[35px] text-center text-white">Тест-драйв
+                                    ></button>
+                            </div>
+                            <div class="w-full mt-4">
+                                <span class="text-white text-[13px]"> <i class="fas fa-tag text-orange-700"></i>Выгода
+                                    по Trade-in до 450 000 ₽ </span>
+                                <span class="text-white text-[13px]"> <i
+                                        class="fas fa-gift text-orange-700"></i>Керамическое покрытие в подарок! </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button
+                    class="bg-black text-white rounded-lg border border-gray-300 w-[30%] md:w-[10%] h-[35px] text-[10px]">Загрузить
+                    еще</button>
+                <div class="w-full flex flex-wrap">
+                    <img src="/images/image 290.png" class="w-full md:w-[50%]">
+                    <div class="w-full md:w-[50%] flex flex-col justify-center items-center">
+                        <span class="text-white text-[30px] font-bold text-center">ОБМЕН ПО TRADE-IN <br>
+                            НА ВЫГОДНЫХ УСЛОВИЯХ</span>
+                        <button class="w-[50%] bg-orange-700 rounded-lg h-[35px]">Отправить заявку ></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <footer class=" w-full bg-black flex flex-col justify-center items-center ">
+        <div
+            class="relative bg-gradient-to-r from-black/50 to-white/30 bg-[url('/images/footer.png')] bg-blend-overlay w-full h-[300px] bg-cover bg-center py-2">
+
+            <div class="absolute flex justify-center flex-col items-center w-full md:w-[40%] md:left-[10%] h-full">
+                <div class="w-full h-[50%] flex flex-col">
+                    <span class="text-white text-[30px] font-bold">
+                        Оставьте заявку <br>на кредит
+                    </span>
+                    <span class="text-white text-[10px]">и получите одобрение за 1 день!</span>
+                </div>
+                <div class="w-full h-[50%] flex flex-row flex-wrap gap-2">
+                    <span class="text-white text-[10px] w-full">Телефон</span>
+                    <input type="text" class="md:w-[60%] w-full h-[40px] rounded-lg bg-black/70 text-white">
+                    <button class="md:w-[38%] w-full rounded-lg h-[40px] bg-orange-700">Отправить заявку ></button>
+                    <input type="checkbox" id="check" class="mb-6">
+                    <label for="check" class="text-white text-[10px]">Согласен на обработку персональных данных.</label>
+                </div>
+            </div>
+        </div>
+        <div class="w-[85%] bg-gray-900 rounded-lg flex flex-wrap p-4">
+            <div class="md:w-[60%] w-full flex flex-col gap-4">
+                <span class="text-white text-[30px] font-bold">Индивидуальное предложение <br>
+                    для корпоративных клиентов</span>
+                <button class="md:w-[40%] w-[90%] h-[40px] bg-orange-700 rounded-lg">Отправить заявку ></button>
+            </div>
+            <div class="md:w-[39%] w-full flex flex-wrap justify-center gap-4 py-3">
+                <img src="/images/w.png" class="w-[130px] h-[130px] rounded-full object-cover object-center">
+                <div class="flex flex-col items-center justify-center">
+                    <span class="text-white text-[25px] font-bold">Татьяна Санникова</span>
+                    <span class="text-white text-[10px]">Отдел корпоративных <br>
+                        продаж АВТОРУСЬ</span>
+                </div>
+            </div>
+        </div>
+        <div class="w-[85%] rounded-lg relative h-[400px]">
+            <img src="/images/map.png" class="w-full object-cover h-full">
+            <div class="absolute bg-gray-900 rounded-lg left-[5%] bottom-[20px]  flex w-[90%] flex-wrap p-4">
+                <div class="md:w-[24%] w-full flex flex-col">
+                    <span class="text-white text-[8px]">Адрес</span>
+                    <span class="text-white text-[12px]">Ярославское шоссе, владение 2 В, <br>
+                        строение 3 (МКАД, 95 км)</span>
+                </div>
+                <div class="md:w-[24%] w-full flex flex-col">
+                    <span class="text-white text-[10px]">Телефон</span>
+                    <span class="text-white text-[20px]"> +7 (999) 999-99-99</span>
+                    <span class="text-white text-[10px]">Мы на связи</span>
+                </div>
+                <div class="md:w-[24%] w-full flex flex-col">
+                    <span class="text-white text-[10px]">Мы на связи</span>
+                    <span class="text-white text-[20px]">Ежедневно <br>
+                        с 09:00 до 21:00</span>
+                </div>
+                <div class="md:w-[24%] w-full flex flex-col justify-center items-center">
+                    <button class="w-[70%] h-[40px] bg-orange-700 rounded-lg">Заказать звонок ></button>
+                </div>
+            </div>
+        </div>
+        <div class="w-[85%] bg-black flex flex-col gap-4 my-4 border border-b-gray-300 p-4">
+            <span class="text-white text-[20px]">Дисклеймер</span>
+            <p class="text-gray-400 text-[15px]">TANK 300 за 3 799 000руб с учетом поддержек. Цена на модель TANK (ТЭНК)
+                300 в комплектации Adventure (Эдвенчер) с двигателем 2,0T 4WD, 2023 года производства, цвет автомобиля:
+                белый, с учетом выгоды по трейд-ин 300 000 рублей. В трейд-ин принимаются автомобили с пробегом со
+                сроком владения и регистрации (постановки на учет) в органах ГИБДД не менее 6 месяцев (в отношении
+                автомобилей бренда TANK, Haval, Great Wall – 3 месяца) до сдачи автомобиля в трейд-ин. В качестве
+                документов, подтверждающих срок владения сдаваемого в трейд-ин автомобиля, собственнику необходимо
+                предоставить копию ПТС или СТС или карточку учета ТС из ГИБДД с печатью и подписью. Подробности
+                уточняйте у менеджеров отдела продаж TANK АВТОРУСЬ. Предложение ограничено, не является офертой и
+                действует с 01.04.2024г. <br>
+                TANK 500 за 5 349 000 руб с учетом поддержек. Цена на модель TANK (ТЭНК) 500 в комплектации Adventure
+                (Эдвенчер) с двигателем 3,0T 4WD, 2023 года производства, цвет автомобиля: белый, с учетом прямой выгоды
+                в 950 000 рублей. Подробности уточняйте у менеджеров отдела продаж TANK АВТОРУСЬ. Предложение
+                ограничено, не является офертой и действует с 01.04.2024г.</p>
+
+
+        </div>
+        <div class="w-[85%] flex flex-wrap border border-b-gray-300 p-4">
+            <div class="md:w-[50%] w-full flex flex-col gap-9">
+                <div class="w-full flex flex-col">
+                    <span class="text-white text-[20px]">АВТОРУСЬ TANK Лосиный Остров</span>
+                    <span class="text-gray-300 text-[10px]">Официальный дилер</span>
+                </div>
+                <div class="w-full">
+                    <span class="text-gray-300 text-[10px]"><i
+                            class="text-gray-300 text-[10px] fas fa-location-dot"></i>Ярославское шоссе, владение 2 В,
+                        строение 3 (МКАД, 95 км)</span>
+                </div>
+                <div class="w-full flex flex-col">
+                    <span class="text-gray-300 text-[10px]">Официальный дилер</span>
+                    <span class="text-white text-[15px]">ООО А АВТОРУСЬ МЫТИЩИ | ОГРН - 1147746695161, ИНН -
+                        7728881903</span>
+                </div>
+            </div>
+            <div class="md:w-[50%] w-full flex flex-col " dir="rtl">
+                <div class="w-[80%] flex flex-wrap gap-2">
+                    <button class="md:w-[50%] w-full h-[40px] rounded-lg bg-orange-700 text-[15px]"><i
+                            class="text-[15px] fas fa-phone"></i>Заказать звонок</button>
+                    <div class="md:w-[45%] w-full flex flex-col"> <span class="text-white text-[20px]">+7 (999)
+                            999-99-99</span>
+                        <span class="text-gray-300 text-[10px]">Мы на связи</span>
+                    </div>
+                    <div class="w-[80%] flex gap-4 space-x-8 mt-8">
+                        <span class="text-white text-[13px]"><i
+                                class="text-orange-700 text-[13px] fas fa-gear"></i>Записаться на сервис</span>
+                        <span class="text-white text-[13px]"><i
+                                class="text-orange-700 text-[13px] fas fa-clock"></i>Тест-драйв</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="w-[85%] flex">
+            <div class="w-[70%]">
+                <span class="text-gray-300 text-[15px]">© 2024, АВТОРУСЬ ТАНК</span>
+            </div>
+            <div class="w-[30%] flex flex-wrap space-x-9">
+                <span class="text-gray-300 text-[15px]">Правовая информация</span>
+                <span class="text-gray-300 text-[15px]">Условия акции</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- modals -->
+    <dialog id="mydialog"  class="rounded-lg bg-black w-[90%] md:w-[40%] p-4 
+         fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 ">
+        <div class="w-full flex gap-2 p-3">
+            <img src="/images/logo.png" class="w-[20px] h-[20px]">
+            <div class="flex flex-col"><span class="text-white text-[20px]">АВТОРУСЬ TANK Лосиный Остров</span>
+                <span class="text-gray-400 text-[15px]">Официальный дилер</span>
+            </div>
+            <button class="text-white w-[30px] h-[30px]"><i class="fas fa-phone text-green-600"></i></button>
+            <button id="closemodal" class="text-white w-[30px] h-[30px] cursor-pointer"><i
+                    class="fas fa-xmark text-red-600"></i></button>
+        </div>
+        <div class="w-full">
+            <span class="text-white text-[25px] font-bold">АВТОРУСЬ TANK Лосиный Остров</span>
+            <span class="text-gray-400 text-[20px]">Официальный дилер</span>
+        </div>
+        <div class="w-full flex flex-col gap-1 p-3">
+            <span class="text-white text-[30px] font-bold">+7 (999) 999-99-99</span>
+            <span class="text-gray-400 text-[15px]">Мы на связи</span>
+        </div>
+        <div class="w-full flex flex-col gap-2 p-3">
+            <span class="text-gray-400 text-[20px]"><i class="fas fa-location-dot"></i>
+                Ярославское шоссе, владение 2 В,
+                строение 3 (МКАД, 95 км)
+            </span>
+            <span class="text-gray-400 text-[20px]"><i class="fas fa-clock"></i>Ежедневно с 09:00 до 21:00</span>
+        </div>
+        <button class="w-[90%] h-[35px] rounded-lg bg-orange-700"><i class="fas fa-phone"></i>
+            Заказать звонок
+        </button>
+        <div>
+        <span class="text-white text-[15px]"><i class="text-orange-700 fas fa-gear"></i>Записаться на сервис</span>
+        <span class="text-white text-[15px]"><i class="text-orange-700 fas fa-clock-rotate-left"></i>
+            Тест-драйв
+        </span>
+        </div>
+    </dialog>
+
+
+
+
+    <script>
+        const open = document.getElementById("openmodal")
+        const close = document.getElementById("closemodal")
+        const dialog = document.getElementById("mydialog")
+
+        open.addEventListener('click', () => {
+            dialog.showModal()
+        })
+
+        close.addEventListener("click", () => {
+            dialog.close()
+        })
+
+
+
+        console.log(open, close, dialog);
+    </script>
+</body>
+
+</html>

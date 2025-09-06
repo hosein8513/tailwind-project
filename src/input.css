@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+
+.gradiant1{
+    background:conic-gradient(orange 0deg 300deg,black 300deg 360deg);
+}
+
+.gradiant2{
+    background:conic-gradient(orange 0deg 180deg,black 180deg 360deg);
+}
+
+.gradiant3{
+    background:conic-gradient(orange 0deg 84deg,black 84deg 360deg);
+}
+.gradiant4{
+    background:conic-gradient(orange 0deg 330deg,black 330deg 360deg);
+}
+
+
+ dialog::backdrop {
+    background: rgba(0,0,0,0.7);
+  }
